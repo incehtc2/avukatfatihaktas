@@ -45,7 +45,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="inline-block mb-6">
               <Image
-                src="/logo.png"
+                src="/logo2.png"
                 alt="Av. Fatih Aktaş — Aktaş Hukuk Bürosu"
                 width={180}
                 height={54}
