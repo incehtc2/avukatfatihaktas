@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm audit *)",
+      "WebFetch(domain:avukatfatihaktas.av.tr)",
+      "WebFetch(domain:webcache.googleusercontent.com)",
+      "WebFetch(domain:web.archive.org)",
+      "WebFetch(domain:avukatsorgula.com)",
+      "WebFetch(domain:bigakoyhaberleri.com)"
+    ]
+  }
+}
