@@ -15,7 +15,7 @@ const fadeUp = {
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden text-center">
+    <section className="relative min-h-[100svh] flex items-end justify-center overflow-hidden text-center pb-32 sm:items-center sm:pb-0">
 
       {/* Background */}
       <div className="absolute inset-0">
@@ -44,7 +44,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-4xl px-6 flex flex-col items-center translate-y-0 sm:translate-y-24">
+      <div className="relative z-10 w-full max-w-4xl px-6 flex flex-col items-center">
 
         {/* çizgi */}
         <motion.div
